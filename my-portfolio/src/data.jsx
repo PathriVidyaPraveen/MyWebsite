@@ -603,13 +603,13 @@ const data = {
       name: "Efficiently Using Extra Register Bits When Smaller Datatype is Needed — ISA Extension and Efficient Quantum Circuit Simulation",
       association: "CS2323 Computer Architecture — Course Project",
       dates: null,
-      description: "Course project on a custom RISC-V ISA extension for low-precision and quantum-inspired arithmetic, with B. Sri Sai Abhinav, guided by Prof. Rajesh Kedia, Department of CSE, IITH.",
+      description: "Course project extending the RISC-V RV64 ISA so that a 64-bit register can hold qubit amplitudes, low-precision ML number formats and error-protected words in place of one wide integer, alongside saturating SIMD down to 1-bit lanes and Hamming(64,57) SEC-DED ECC arithmetic, with every instruction implemented and verified in a C++17 RISC-V simulator. With B. Sri Sai Abhinav, guided by Prof. Rajesh Kedia, Department of CSE, IITH.",
       bullets: [
-        "Added a SIMD framework and BFloat16/Float16/MSFP16 arithmetic within standard 64-bit registers.",
-        "Designed a Quantum-Inspired ALU that packs complex amplitudes into registers to simulate quantum arithmetic classically.",
-        "Verified all extensions in a custom ~4000-line C simulator."
+        "Designed a Quantum ALU encoding a qubit amplitude α ∈ ℂ per register as a 4-bit tag and two 30-bit Q1.29 fixed-point parts (resolution 2⁻²⁹), with (α, β) held in paired registers for single-qubit state evolution.",
+        "Implemented gates as instructions: Hadamard butterfly (α ± β)/√2, Pauli-X swap, e^{iθ} phase rotation, Born-rule measurement with P(0) = |α|²/(|α|²+|β|²) and renormalization; noisy qubits were tracked on the Bloch sphere.",
+        "Added 4-lane BFloat16, FP16 and Brainwave MSFP16 arithmetic: BF16 keeps FP32's exponent range for DNN training, MSFP16 shares one exponent across 13-bit mantissas, with fused multiply-add and dot products."
       ],
-      technologies: ["C", "RISC-V", "Computer Architecture", "ISA Design", "SIMD", "Quantum Computing", "Error Correction Codes", "Signal Processing"],
+      technologies: ["Quantum Computing", "Computer Architecture", "RISC-V", "ISA Design", "Floating-Point Arithmetic", "SIMD", "Error Correcting Codes", "C++"],
       github: "https://github.com/bssabhinavbss/Computer-architecture-project",
       liveDemo: null
     },
