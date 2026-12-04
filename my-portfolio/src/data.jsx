@@ -374,7 +374,8 @@ const data = {
         "Convex Optimization": "https://github.com/PathriVidyaPraveen/EE5606-Convex-Optimization",
         "Information Theory - Coding and Inference": "https://github.com/PathriVidyaPraveen/EE5903-Information-Theory-Coding-and-Inference",
         "Complex Variables": "https://github.com/PathriVidyaPraveen/Complex-Variables-MA2130",
-        "Introduction to Statistics": "https://github.com/PathriVidyaPraveen/Introduction-to-Statistics-MA2140"
+        "Introduction to Statistics": "https://github.com/PathriVidyaPraveen/Introduction-to-Statistics-MA2140",
+        "Concentration Inequalities": "https://github.com/PathriVidyaPraveen/Concentration-Inequalities-AI2200"
       }
     },
     {
@@ -583,6 +584,20 @@ const data = {
       github: null,
       liveDemo: "https://www.linkedin.com/in/pathri-vidya-praveen-9834b531a/overlay/Project/703401299/treasury/?profileId=ACoAAFDgMjMBx5blDUnHkJFNNGpVLwMKGFPLl64",
       liveDemoLabel: "Certificate"
+    },
+    {
+      name: "BESSEL: A Domain-Specific Language for Schrödinger and Gross–Pitaevskii Dynamics in Quantum and Condensed Matter Physics",
+      association: "CS3423 Compilers-II — Course Project",
+      dates: null,
+      description: "Course project designing BESSEL (Bose–Einstein–Schrödinger Simulation and Execution Language), which compiles textbook-form Hamiltonians for the time-dependent Schrödinger, Gross–Pitaevskii and time-independent Schrödinger equations into norm-conserving solvers. With Dara Pooja, Ruhin Bhattasali, Tamminana Amrutha, Thumma Tejaswi and Priyanka Ghimire, guided by Prof. Ashish Mishra and Prof. Ramakrishna Upadrasta, Department of CSE, IITH.",
+      bullets: [
+        "Built a type system over the SI dimension group ℤ⁷ that statically checks Ĥ is an energy, infers ħ from iħ∂ₜψ, and decomposes Ĥ into kinetic, potential and g|ψ|²ψ terms to classify programs as TDSE, GPE or TISE.",
+        "Compiled each class to a physics-respecting solver: unitary Crank–Nicolson with Thomas/Sherman–Morrison solves, ADI splitting in 2D/3D, Picard iteration for the GPE, and Lanczos (ARPACK) for bound states.",
+        "Lowered through a custom MLIR dialect into polyhedral loop nests, tiling and parallelizing only where exact dependence analysis proves it legal; recovered E₀ = 0.49992 vs exact ħω/2 with norm, energy and ⟨σ_z⟩ conserved."
+      ],
+      technologies: ["Compiler Design", "MLIR", "Polyhedral Compilation", "Type Systems", "Quantum Mechanics", "Bose–Einstein Condensates", "Numerical PDEs", "Domain-Specific Languages"],
+      github: "https://github.com/PathriVidyaPraveen/BESSEL-DSL",
+      liveDemo: null
     },
     {
       name: "Efficiently Using Extra Register Bits When Smaller Datatype is Needed — ISA Extension and Efficient Quantum Circuit Simulation",
