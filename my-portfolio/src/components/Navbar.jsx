@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 
 const EXPERIENCE_ITEMS = [
   { to: '/experience/research', label: 'Research' },
+  { to: '/experience/industry', label: 'Industry' },
   { to: '/experience/teaching', label: 'Teaching' },
   { to: '/experience/academic-service', label: 'Academic Service & Activities' },
 ];

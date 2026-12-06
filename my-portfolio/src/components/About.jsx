@@ -5,6 +5,7 @@ const HIGHLIGHT_PHRASES = [
   "third-year Computer Science and Engineering",
   "Double Major in Mathematics",
   "Minor in Electrical Engineering",
+  "Applied AI Research Scientist Intern at Thomson Reuters Labs, Bangalore",
 ];
 
 const renderHighlighted = (text, phrases) => {

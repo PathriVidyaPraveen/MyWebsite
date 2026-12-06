@@ -5,6 +5,7 @@ import Experience from '@/components/Experience.jsx';
 
 const CATEGORIES = {
   research: { items: data.experience.research, title: 'Research' },
+  industry: { items: data.experience.industry, title: 'Industry Experience' },
   teaching: { items: data.experience.teaching, title: 'Teaching' },
   'academic-service': { items: data.experience.academicServiceAndActivities, title: 'Academic Service & Activities' },
 };

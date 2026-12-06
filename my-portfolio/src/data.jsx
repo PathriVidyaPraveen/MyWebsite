@@ -14,7 +14,7 @@ const data = {
 
   about: {
     summary: "",
-    detailed: "I am a third-year Computer Science and Engineering undergraduate at IIT Hyderabad, pursuing a Double Major in Mathematics and a Minor in Electrical Engineering. My work draws on Physics, Mathematics, Electrical Engineering (particularly Communications, Signal Processing and Learning) and Artificial Intelligence. Beyond academics and research, I love listening to music and exploring psychology and philosophy in my free time."
+    detailed: "I am a third-year Computer Science and Engineering undergraduate at IIT Hyderabad, pursuing a Double Major in Mathematics and a Minor in Electrical Engineering. I am an incoming Applied AI Research Scientist Intern at Thomson Reuters Labs, Bangalore (June – December 2027). My work draws on Physics, Mathematics, Electrical Engineering (particularly Communications, Signal Processing and Learning) and Artificial Intelligence. Beyond academics and research, I love listening to music and exploring psychology and philosophy in my free time."
   },
 
   experience: {
@@ -97,6 +97,22 @@ const data = {
           "Investigated the integration of physiological signal cues with GAN-based representations and Vision Transformers to improve robustness against synthetic manipulations.",
           "Explored multimodal feature fusion techniques for improving reliability and interpretability of deepfake detection systems.",
           "This research was done along with Adishesh Balaji under supervision of Prof. Sumohana S. Channappayya."
+        ]
+      }
+    ],
+
+    industry: [
+      {
+        title: "Applied AI Research Scientist Intern",
+        role: "Incoming",
+        workplace: "Thomson Reuters Labs, Bangalore",
+        duration: "June 2027 – December 2027",
+        description: "Incoming research scientist intern at Thomson Reuters Labs, the company's applied research group in Information Retrieval, Natural Language Processing and Machine Learning, serving its Legal, Tax & Accounting, Government and Reuters News segments.",
+        bullets: [
+          "Will research LLM-based agents that plan, reason and use tools through protocols such as MCP and A2A, alone or in multi-agent workflows, for knowledge-intensive legal, tax and news tasks.",
+          "Will study retrieval-augmented generation and graph-based retrieval (RAG, GraphRAG) for grounding LLM outputs in large, unstructured professional corpora, with a focus on faithfulness and retrieval quality.",
+          "Will develop evaluation and benchmarking methods for agentic systems, covering reasoning reliability, guardrails and human oversight as part of responsible AI.",
+          "Will carry models through the full research lifecycle, from hypothesis and experimentation to evaluation and delivery, within a cross-functional global team."
         ]
       }
     ],
