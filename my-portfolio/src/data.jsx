@@ -123,7 +123,10 @@ const data = {
         role: "Teaching Assistant",
         workplace: "Department of Electrical Engineering, IIT Hyderabad",
         duration: "Jan 2027 – May 2027",
-        description: "Assisting as a Teaching Assistant for EE3800/EE5903 Information Theory, Coding and Inference course during the Jan–May 2027 semester under Prof. Anjana A M, supporting tutorials, course administration, and student discussions."
+        description: "Assisting as a Teaching Assistant for EE3800/EE5903 Information Theory, Coding and Inference course during the Jan–May 2027 semester under Prof. Anjana A M, supporting tutorials, course administration, and student discussions.",
+        projectLinks: [
+          { label: "Course Webpage", url: "https://anjanamahesh.github.io/courses/EE3800_ITC.html" }
+        ]
       },
       {
         title: "NPTEL Theory of Computation",
