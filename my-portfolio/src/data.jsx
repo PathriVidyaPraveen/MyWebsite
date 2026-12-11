@@ -355,7 +355,7 @@ const data = {
       degree: "B.Tech Double Major in Mathematics",
       dates: "July 2026 - July 2028",
       grade: "9.00",
-      description: "Coursework:\n1) Numerical Analysis\n2) Fuzzy Logic Connectives: Theory and Applications",
+      description: "Coursework:\n1) Mathematical Fluid Dynamics\n2) Introduction to Finite Element Methods\n3) Measure and Integration\n4) Topology\n5) Fuzzy Logic Connectives: Theory and Applications\n6) Multivariable Calculus\n7) Numerical Analysis",
       courseLinks: {
         "Fuzzy Logic Connectives: Theory and Applications": "https://github.com/PathriVidyaPraveen/Fuzzy-Logic-Connectives-Theory-and-Applications-MA6040"
       }
@@ -365,7 +365,7 @@ const data = {
       degree: "B.Tech Minor in Electrical Engineering",
       dates: "July 2026 - July 2028",
       grade: "10.00",
-      description: "Coursework:\n1) Linear Systems and Signal Processing\n2) Quantum Error Correction\n3) Deep Learning",
+      description: "Coursework:\n1) Quantum Error Correction\n2) Deep Learning\n3) Linear Systems and Signal Processing",
       courseLinks: {
         "Linear Systems and Signal Processing": "https://github.com/PathriVidyaPraveen/Linear-Systems-and-Signal-Processing-EE1206",
         "Quantum Error Correction": "https://github.com/PathriVidyaPraveen/Quantum-Error-Correction-EE5750",
@@ -377,7 +377,7 @@ const data = {
       degree: "B.Tech Computer Science and Engineering",
       dates: "July 2024 - July 2028",
       grade: "9.24",
-      description: "Received the Academic Excellence Award (April 2025) for securing the highest first-semester CGPA (9.88) among the CSE'28 batch.\n\nMachine Learning & AI: Convex Optimization 2 - Algorithms, Concentration Inequalities, Foundations of Machine Learning, Artificial Intelligence, Probability and Random Variables\n\nMathematics: Introduction to Metric Spaces, Introduction to Group Theory, Vector Calculus, Differential Equations, Transform Techniques, Complex Variables, Linear Algebra, Introduction to Statistics, Calculus-II, Calculus-I\n\nElectrical Engineering: Information Theory - Coding and Inference, Convex Optimization, Random Processes, Energy Management, Digital Circuits, Basic Electrical Engineering\n\nTheoretical Computer Science: Theory of Computation, Algorithms, Data Structures, Discrete Maths for Computer Science\n\nComputer Systems: Compilers-II, Compilers-I, OS-II, OS-I, DBMS-II, DBMS-I, Computer Networks, Computer Architecture, Software Development Fundamentals, Introduction to Programming, Intoduction to Computing\n\nPhysics: Modern Physics, Physics Lab\n\nPsychology: Psychology of Well Being, Psychopathology and Mental Health, Psychology of Interpersonal Relationships, Psychology for Everyday Life\n\nAdditional Coursework: Systems Biology, Consumers and Commodities - An Introduction to Economic Anthropology, Introduction to Life Sciences, Environmental Chemistry, Digital Fabrication, Japanese Culture and Society, Communication Skills, Courts and Lawyers",
+      description: "Received the Academic Excellence Award (April 2025) for securing the highest first-semester CGPA (9.88) among the CSE'28 batch.\n\nMathematics: Introduction to Metric Spaces, Introduction to Group Theory, Complex Variables, Linear Algebra, Differential Equations, Transform Techniques, Vector Calculus, Introduction to Statistics, Calculus-II, Calculus-I\n\nMachine Learning & AI: Convex Optimization 2 - Algorithms, Concentration Inequalities, Natural Language Processing, Foundations of Machine Learning, Probability and Random Variables, Artificial Intelligence\n\nElectrical Engineering: Information Theory - Coding and Inference, Convex Optimization, Random Processes, Digital Circuits, Basic Electrical Engineering, Energy Management\n\nTheoretical Computer Science: Computational Complexity, Topics in Theoretical Computer Science, Theory of Computation, Algorithms, Discrete Maths for Computer Science, Data Structures\n\nPhysics: Modern Physics, Physics Lab\n\nComputer Systems: Computer Architecture, Compilers-II, Compilers-I, Computer Networks, Operating Systems-II, Operating Systems-I, Database Management Systems-II, Database Management Systems-I, Software Development Fundamentals, Introduction to Programming, Introduction to Computing\n\nPsychology: Psychology of Well Being, Psychopathology and Mental Health, Psychology of Interpersonal Relationships, Psychology for Everyday Life\n\nAdditional Coursework: Systems Biology, Consumers and Commodities - An Introduction to Economic Anthropology, Introduction to Life Sciences, Environmental Chemistry, Digital Fabrication, Japanese Culture and Society, Communication Skills, Courts and Lawyers, Ethics and Values",
       courseLinks: {
         "Vector Calculus": "https://github.com/PathriVidyaPraveen/Vector-Calculus-MA1130",
         "Convex Optimization 2 - Algorithms": "https://github.com/PathriVidyaPraveen/Convex-Optimization-2-Algorithms-CS5660",
@@ -388,8 +388,8 @@ const data = {
         "Theory of Computation": "https://github.com/PathriVidyaPraveen/Theory-of-Computation-CS2030",
         "Algorithms": "https://github.com/PathriVidyaPraveen/CS2443-Algorithms",
         "Compilers-I": "https://github.com/PathriVidyaPraveen/CS3320-Compilers-1",
-        "OS-II": "https://github.com/PathriVidyaPraveen/Operating-Systems-2-CS3523",
-        "DBMS-II": "https://github.com/PathriVidyaPraveen/CS3563-DBMS-II",
+        "Operating Systems-II": "https://github.com/PathriVidyaPraveen/Operating-Systems-2-CS3523",
+        "Database Management Systems-II": "https://github.com/PathriVidyaPraveen/CS3563-DBMS-II",
         "Convex Optimization": "https://github.com/PathriVidyaPraveen/EE5606-Convex-Optimization",
         "Information Theory - Coding and Inference": "https://github.com/PathriVidyaPraveen/EE5903-Information-Theory-Coding-and-Inference",
         "Complex Variables": "https://github.com/PathriVidyaPraveen/Complex-Variables-MA2130",
