@@ -355,7 +355,7 @@ const data = {
       degree: "B.Tech Double Major in Mathematics",
       dates: "July 2026 - July 2028",
       grade: "9.00",
-      description: "Coursework:\n1) Mathematical Fluid Dynamics\n2) Introduction to Finite Element Methods\n3) Measure and Integration\n4) Topology\n5) Fuzzy Logic Connectives: Theory and Applications\n6) Multivariable Calculus\n7) Numerical Analysis",
+      description: "Coursework:\n1) Fuzzy Logic Connectives: Theory and Applications\n2) Numerical Analysis",
       courseLinks: {
         "Fuzzy Logic Connectives: Theory and Applications": "https://github.com/PathriVidyaPraveen/Fuzzy-Logic-Connectives-Theory-and-Applications-MA6040"
       }
@@ -365,11 +365,12 @@ const data = {
       degree: "B.Tech Minor in Electrical Engineering",
       dates: "July 2026 - July 2028",
       grade: "10.00",
-      description: "Coursework:\n1) Quantum Error Correction\n2) Deep Learning\n3) Linear Systems and Signal Processing",
+      description: "Coursework:\n1) Quantum Error Correction\n2) Information Theory - Coding and Inference\n3) Deep Learning\n4) Linear Systems and Signal Processing",
       courseLinks: {
         "Linear Systems and Signal Processing": "https://github.com/PathriVidyaPraveen/Linear-Systems-and-Signal-Processing-EE1206",
         "Quantum Error Correction": "https://github.com/PathriVidyaPraveen/Quantum-Error-Correction-EE5750",
-        "Deep Learning": "https://github.com/PathriVidyaPraveen/Deep-Learning-EE6380"
+        "Deep Learning": "https://github.com/PathriVidyaPraveen/Deep-Learning-EE6380",
+        "Information Theory - Coding and Inference": "https://github.com/PathriVidyaPraveen/EE5903-Information-Theory-Coding-and-Inference"
       }
     },
     {
@@ -377,7 +378,7 @@ const data = {
       degree: "B.Tech Computer Science and Engineering",
       dates: "July 2024 - July 2028",
       grade: "9.24",
-      description: "Received the Academic Excellence Award (April 2025) for securing the highest first-semester CGPA (9.88) among the CSE'28 batch.\n\nMathematics: Introduction to Metric Spaces, Introduction to Group Theory, Complex Variables, Linear Algebra, Differential Equations, Transform Techniques, Vector Calculus, Introduction to Statistics, Calculus-II, Calculus-I\n\nMachine Learning & AI: Convex Optimization 2 - Algorithms, Concentration Inequalities, Natural Language Processing, Foundations of Machine Learning, Probability and Random Variables, Artificial Intelligence\n\nElectrical Engineering: Information Theory - Coding and Inference, Convex Optimization, Random Processes, Digital Circuits, Basic Electrical Engineering, Energy Management\n\nTheoretical Computer Science: Computational Complexity, Topics in Theoretical Computer Science, Theory of Computation, Algorithms, Discrete Maths for Computer Science, Data Structures\n\nPhysics: Modern Physics, Physics Lab\n\nComputer Systems: Computer Architecture, Compilers-II, Compilers-I, Computer Networks, Operating Systems-II, Operating Systems-I, Database Management Systems-II, Database Management Systems-I, Software Development Fundamentals, Introduction to Programming, Introduction to Computing\n\nPsychology: Psychology of Well Being, Psychopathology and Mental Health, Psychology of Interpersonal Relationships, Psychology for Everyday Life\n\nAdditional Coursework: Systems Biology, Consumers and Commodities - An Introduction to Economic Anthropology, Introduction to Life Sciences, Environmental Chemistry, Digital Fabrication, Japanese Culture and Society, Communication Skills, Courts and Lawyers, Ethics and Values",
+      description: "Received the Academic Excellence Award (April 2025) for securing the highest first-semester CGPA (9.88) among the CSE'28 batch.\n\nMathematics: Introduction to Metric Spaces, Introduction to Group Theory, Complex Variables, Linear Algebra, Differential Equations, Transform Techniques, Vector Calculus, Introduction to Statistics, Calculus-II, Calculus-I\n\nMachine Learning & AI: Convex Optimization 2 - Algorithms, Concentration Inequalities, Foundations of Machine Learning, Probability and Random Variables, Artificial Intelligence\n\nElectrical Engineering: Convex Optimization, Random Processes, Digital Circuits, Basic Electrical Engineering, Energy Management\n\nTheoretical Computer Science: Theory of Computation, Algorithms, Discrete Maths for Computer Science, Data Structures\n\nPhysics: Modern Physics, Physics Lab\n\nComputer Systems: Computer Architecture, Compilers-II, Compilers-I, Computer Networks, Operating Systems-II, Operating Systems-I, Database Management Systems-II, Database Management Systems-I, Software Development Fundamentals, Introduction to Programming, Introduction to Computing\n\nPsychology: Psychology of Well Being, Psychopathology and Mental Health, Psychology of Interpersonal Relationships, Psychology for Everyday Life\n\nAdditional Coursework: Systems Biology, Consumers and Commodities - An Introduction to Economic Anthropology, Introduction to Life Sciences, Environmental Chemistry, Digital Fabrication, Japanese Culture and Society, Communication Skills, Courts and Lawyers",
       courseLinks: {
         "Vector Calculus": "https://github.com/PathriVidyaPraveen/Vector-Calculus-MA1130",
         "Convex Optimization 2 - Algorithms": "https://github.com/PathriVidyaPraveen/Convex-Optimization-2-Algorithms-CS5660",
@@ -391,7 +392,6 @@ const data = {
         "Operating Systems-II": "https://github.com/PathriVidyaPraveen/Operating-Systems-2-CS3523",
         "Database Management Systems-II": "https://github.com/PathriVidyaPraveen/CS3563-DBMS-II",
         "Convex Optimization": "https://github.com/PathriVidyaPraveen/EE5606-Convex-Optimization",
-        "Information Theory - Coding and Inference": "https://github.com/PathriVidyaPraveen/EE5903-Information-Theory-Coding-and-Inference",
         "Complex Variables": "https://github.com/PathriVidyaPraveen/Complex-Variables-MA2130",
         "Introduction to Statistics": "https://github.com/PathriVidyaPraveen/Introduction-to-Statistics-MA2140",
         "Concentration Inequalities": "https://github.com/PathriVidyaPraveen/Concentration-Inequalities-AI2200"
