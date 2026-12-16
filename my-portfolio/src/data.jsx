@@ -135,7 +135,7 @@ const data = {
         duration: "Jan 2027 – May 2027",
         description: "Assisting as a Teaching Assistant for the NPTEL Theory of Computation course during the Jan–May 2027 session under Prof. Subrahmanyam Kalyanasundaram, preparing weekly assignments and solution keys, designing auto-gradable assessments, and addressing student queries on the course forum.",
         projectLinks: [
-          { label: "Course Webpage", url: "https://onlinecourses.nptel.ac.in/e-learning/preview/noc26_cs85" }
+          { label: "Course Webpage", url: "https://onlinecourses.nptel.ac.in/e-learning/preview/noc27_cs21" }
         ]
       },
       {
