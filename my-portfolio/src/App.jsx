@@ -18,6 +18,7 @@ import ProjectsPage from './pages/ProjectsPage.jsx';
 import EducationPage from './pages/EducationPage.jsx';
 import AwardsPage from './pages/AwardsPage.jsx';
 import CertificationsPage from './pages/CertificationsPage.jsx';
+import WritingPage from './pages/WritingPage.jsx';
 
 function Layout({ children }) {
   return (
@@ -78,6 +79,8 @@ function App() {
           <Route path="/education" element={<EducationPage />} />
           <Route path="/awards" element={<AwardsPage />} />
           <Route path="/certifications" element={<CertificationsPage />} />
+          <Route path="/literature" element={<WritingPage />} />
+          <Route path="/writing" element={<Navigate to="/literature" replace />} />
         </Routes>
       </Layout>
     </BrowserRouter>

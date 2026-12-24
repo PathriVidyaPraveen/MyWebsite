@@ -1,5 +1,6 @@
 // src/components/About.js
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 const HIGHLIGHT_PHRASES = [
   "third-year Computer Science and Engineering",
@@ -26,6 +27,16 @@ const About = ({ data }) => {
       <p className="text-lg leading-relaxed mb-4">
         {renderHighlighted(data.about.detailed, HIGHLIGHT_PHRASES)}
       </p>
+      {data.writing?.aboutTeaser && (
+        <div className="mb-6 border-l-4 border-accent-ink pl-4 py-1">
+          <p className="font-serif text-xl italic text-gray-200 leading-relaxed">
+            {data.writing.aboutTeaser}{' '}
+            <Link to="/literature" className="not-italic font-sans text-base text-accent-ink hover:text-amber-300 font-semibold whitespace-nowrap">
+              Explore my writing →
+            </Link>
+          </p>
+        </div>
+      )}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-md">
         <div>
           <h3 className="font-semibold text-white mb-2">Personal Details:</h3>

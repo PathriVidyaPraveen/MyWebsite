@@ -979,6 +979,94 @@ const data = {
     }
   ],
 
+  // ---------------------------------------------------------------------------
+  // WRITING — everything on the /writing page comes from here.
+  // Fields left empty ("" or []) are hidden automatically on the page.
+  // Replace every value wrapped in [square brackets] with your own content.
+  // ---------------------------------------------------------------------------
+  writing: {
+    penName: "", // e.g. "V. Praveen" — leave "" to use your real name
+    tagline: "Exploring the human experience through fiction.",
+
+    // A short teaser shown in the About section on the home page.
+    aboutTeaser: "I also write novels, where my fascination with psychology, philosophy and human emotions finds a different form of expression.",
+
+    // Author bio, one string per paragraph. Wrap text in *asterisks* for italics. Write in first person to match the rest of the site.
+    bio: [
+      "My journey into fiction began alongside my academic pursuits, but it was through my exposure to the liberal arts that I discovered an entirely different dimension of intellectual curiosity. Courses in psychology and philosophy introduced me to questions that extended beyond the mathematical and scientific frameworks I was accustomed to — questions about human behaviour, consciousness, emotions, relationships, and the nature of existence itself. The more I engaged with these ideas, the more I felt the need to explore them beyond the boundaries of a classroom. Fiction became my medium for doing so: a space where questions could be lived through characters rather than merely studied in theory. This eventually led me to write my first novel, *Grahanam*.",
+      "As a writer, I do not wish to confine myself to a particular genre. I am interested in exploring the many dimensions of human existence through stories that bring together emotional depth, intellectual curiosity, and the complexity of lived experiences. Whether intimate or expansive, comforting or unsettling, I hope to create narratives that resonate beyond their immediate events. I write for readers who enjoy discovering the extraordinary within the ordinary, finding themselves within fictional lives, and carrying something of a story long after its final page."
+    ],
+
+    // Your writing philosophy: one central quote plus a few principles.
+    philosophy: {
+      quote: "A story need not change the world. Sometimes, it is enough if it changes the way someone looks at it.",
+      principles: [
+        {
+          title: "Stories Before Genres",
+          text: "I do not wish to approach a story with the boundaries of a genre already drawn around it. Every story deserves to discover its own form, atmosphere, and voice, guided by what it seeks to express rather than what it is expected to be."
+        },
+        {
+          title: "The Humanity Within Every Story",
+          text: "At the heart of every story I wish to tell lies something fundamentally human. No matter how ordinary or extraordinary its circumstances, a story should allow us to encounter a life beyond our own and perhaps understand something more about ourselves in the process."
+        },
+        {
+          title: "The Beauty of Unanswered Questions",
+          text: "Not every story needs to provide an answer, a lesson, or even a sense of closure. Some of the most meaningful stories are those that remain with us long after we have finished reading, quietly inviting us to see, feel, and question things differently."
+        }
+      ]
+    },
+
+    // Your style, shown as short descriptive paragraphs and tags.
+    style: {
+      description: "My writing is shaped by a fascination with the human mind and the philosophical questions surrounding our existence, both of which grew through my engagement with the liberal arts. I am drawn to character-centred narratives that allow ideas to emerge organically through human experiences rather than presenting them as abstract arguments. I seek to balance emotional depth with intellectual exploration, using fiction to examine not only what happens to people, but also how they perceive, experience, and make meaning of what happens to them.",
+      genres: ["Psychological Fiction", "Philosophical Fiction"],
+      themes: ["Human Nature", "Uncertainty", "Knowledge and Existence"],
+      influences: [] // add authors/books here to show an "Influences" group
+    },
+
+    // Published novels. Put cover images in /public (e.g. public/covers/my-novel.jpg)
+    // and reference them as "/covers/my-novel.jpg". Optional status badge: "Ongoing" | "Upcoming" (omit for finished books).
+    novels: [
+      {
+        title: "Grahanam",
+        subtitle: "Not All Shadows Disappear with Light", // optional
+        cover: "/covers/grahanam.jpg",
+        genre: "Psychological Horror Thriller",
+        published: "December 2026",
+        length: "", // e.g. "32 chapters" or "~80,000 words"
+        language: "English",
+        logline: "Some shadows don’t disappear when the light returns—they wait for you to become dark enough to see them.",
+        // A string, or an array of strings for multiple paragraphs. **bold** and *italic* are supported.
+        synopsis: "Not all shadows disappear with light. Adi, a police officer in Visakhapatnam, lives a happy, ordinary life with his wife Nila and their two children, Dhruv and thirteen-year-old Tara. Until Tara disappears without a trace. What begins as a desperate search for his daughter slowly leads Adi towards truths far more horrifying than anything he was prepared to face. Some mysteries are better left buried. Some truths are better left unknown. *Grahanam* is a haunting psychological horror novel about happiness, uncertainty, and the terrifying consequences of uncovering the unknown. The eclipse will pass. But will the darkness?",
+        tags: [],
+        // Paste the store URLs when the book goes live; buttons appear automatically.
+        // While every url is empty, a "Coming soon" badge is shown instead.
+        links: [
+          { label: "Buy on Amazon", url: "" },
+          { label: "Read on Google Play Books", url: "" }
+        ],
+        comingSoonText: "Coming soon on Amazon & Google Play Books"
+      }
+    ],
+
+    // What you are working on right now (optional — set to null to hide).
+    currentlyWriting: {
+      title: "Aporia",
+      subtitle: "The Unbearable Burden of Knowing Everything",
+      genre: "Philosophical Science-Fiction Thriller",
+      note: "He set out to master time. Instead, he was given all of it.\nEvery moment that was, is, and will be.\nBut what happens to the meaning of life when nothing remains unknown?" // short teaser shown under the genre; "\n" starts a new line
+    },
+
+    // Your author profiles on reading platforms / social media.
+    profiles: [
+      // { label: "Wattpad", url: "https://www.wattpad.com/user/..." },
+      // { label: "Pratilipi", url: "https://..." },
+      // { label: "Amazon Author Page", url: "https://..." },
+      // { label: "Goodreads", url: "https://..." },
+      // { label: "Instagram", url: "https://instagram.com/..." },
+    ]
+  },
+
   languages: [
     { name: "English", proficiency: "Full professional proficiency" },
     { name: "Hindi", proficiency: "Working proficiency" },

@@ -37,7 +37,7 @@ const Contact = ({ data }) => {
     <div className="bg-component-bg p-8 rounded-lg shadow-xl text-center">
       <h2 className="text-3xl font-bold text-accent-blue mb-6 border-b-2 border-accent-blue pb-2 inline-block px-4">Get In Touch</h2>
       <p className="text-lg text-gray-200 mb-8 max-w-xl mx-auto">
-        Feel free to connect with me! I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.
+        Feel free to connect with me! I'm always open to discussing research, new projects, or opportunities to be part of your vision — and just as happy to talk about stories, writing ideas, or your thoughts on my novels.
       </p>
 
       <form ref={formRef} onSubmit={handleSubmit} className="max-w-xl mx-auto text-left space-y-4">

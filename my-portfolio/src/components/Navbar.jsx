@@ -29,6 +29,7 @@ const Navbar = () => {
       <div className="container mx-auto flex justify-center items-center">
         <div className="flex gap-8 flex-wrap justify-center items-center">
           <Link to="/" className={linkClass}>Home</Link>
+          <Link to="/literature" className={linkClass}>Literature</Link>
 
           <div className="relative" ref={dropdownRef}>
             <button
