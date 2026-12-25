@@ -80,6 +80,7 @@ const data = {
       },
       {
         title: "Zero Correlation Linear Cryptanalysis on Unbalanced Fiestel Networks",
+        role: "Cryptography Research Intern",
         workplace: "Center for Cryptography and Cybersecurity, IIT Hyderabad",
         workplaceUrl: "https://ccs.iith.ac.in/",
         duration: "May 2026 – July 2026",
@@ -87,6 +88,9 @@ const data = {
           "Investigated Zero-Correlation Linear Cryptanalysis of the block cipher SM4, focusing on unbalanced Feistel network structures.",
           "Developed mathematical frameworks for analyzing linear and differential cryptanalytic distinguishers and their properties.",
           "Performed complexity-theoretic analysis of cryptanalytic attacks, studying computational feasibility under practical resource constraints."
+        ],
+        projectLinks: [
+          { label: "Center for Cryptography and Cybersecurity Website", url: "https://ccs.iith.ac.in/" }
         ]
       },
       {
