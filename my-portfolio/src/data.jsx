@@ -32,16 +32,17 @@ const data = {
         ]
       },
       {
-        id: "quantum-hardware-research",
-        title: "Superconducting Quantum Hardware & Condensed Matter Physics",
-        workplace: "Ultrafast Terahertz Photonics Laboratory (UTPL), Department of Physics, IIT Hyderabad",
-        duration: "Nov 2026 – Present",
+        id: "quantum-codes-research",
+        title: "Dynamically Generated Quantum Codes & Statistical Physics",
+        workplace: "Department of Electrical Engineering, IIT Hyderabad",
+        duration: "Dec 2026 – Present",
         bullets: [
-          "Investigating the electrodynamics of conventional and high-Tc superconductors, with emphasis on cuprates such as YBCO (YBa₂Cu₃O₇₋δ) alongside Aluminium and Niobium thin films — studying London electrodynamics, Meissner screening, flux penetration and superconducting coherence.",
-          "Exploring the interplay of geometric and kinetic inductance in superconducting thin films, including high-impedance resonators, superinductance and the Pearl length, modelled through equivalent LC/RLC circuits.",
-          "Studying superconducting split-ring resonator (SRR) metamaterials and multilayer superconducting circuits, using 3D-MLSI for inductance extraction, current-distribution modelling and device optimization, with connections to superconducting quantum circuit architecture.",
-          "Exploring light–matter interactions and nonequilibrium phenomena in superconducting quantum materials via terahertz time-domain spectroscopy (THz-TDS) and optical pump–THz probe spectroscopy, linking their electromagnetic response to photon-detection hardware.",
-          "This research is being done under supervision of Prof. Yogesh Kumar Srivastava, as a faculty-associated project through the Quantum Engineering & Technology Club."
+          "Exploring dynamically generated quantum error-correcting codes and concatenated stabilizer code constructions, with emphasis on how local encoding operations give rise to global quantum information protection and nontrivial code-distance scaling.",
+          "Studying the mathematical structure of stabilizer codes, Pauli operators, Clifford dynamics and recursive code constructions to understand the emergence of quantum information protection across multiple length scales.",
+          "Investigating connections between quantum error correction and classical statistical mechanics, particularly mappings to Ising models, spin-glass physics and coding phase transitions on tree-like geometries.",
+          "Exploring the interplay between quantum entanglement, noise, error propagation and information recoverability, with emphasis on the boundaries separating quantum coding, classical coding and noncoding regimes.",
+          "Building upon the framework of \"Dynamically Generated Concatenated Codes and Their Phase Diagrams\" (Sommers, Huse & Gullans, 2025), exploring potential extensions to dynamically generated quantum codes and their information-theoretic properties.",
+          "This research is being done under supervision of Prof. Lakshmi Prasad Natarajan."
         ]
       },
       {
@@ -196,17 +197,17 @@ const data = {
         ]
       },
       {
-        title: "Quantum Hardware Core Member",
+        title: "Quantum Information and Quantum Error Correction Core Member",
         workplace: "QET — The Quantum Technologies Club of IIT Hyderabad",
         duration: "Sep 2026 – Present",
-        description: "I work on the physical side of quantum computing — studying how qubits are realized, controlled and measured, and how noise and decoherence shape the design of practical quantum hardware. Alongside this, I contribute to the club's broader work across its three domains:",
+        description: "I work on quantum information and quantum error correction — studying how quantum information is encoded, transmitted and processed, how noise acts on it through quantum channels, and how error-correcting codes and fault tolerance protect it. As part of this, I am pursuing research on dynamically generated quantum codes and their connections to statistical physics under the supervision of Prof. Lakshmi Prasad Natarajan, Department of Electrical Engineering. Alongside this, I contribute to the club's broader work across its three domains:",
         bullets: [
           "Quantum Hardware — Quantum systems and qubit realizations, quantum dynamics, control, measurement, noise, decoherence, and physical quantum-computing architectures.",
           "Quantum Error Correction and Communication — Quantum information, open quantum systems, quantum channels, error-correcting codes, fault tolerance, entanglement, and quantum communication.",
           "Quantum Algorithms and Quantum Machine Learning — Quantum mechanics-inspired computational methods, quantum algorithms, variational quantum systems, quantum simulation, optimization, and quantum machine learning."
         ],
         projectLinks: [
-          { label: "My Quantum Hardware Research", url: "/experience/research#quantum-hardware-research", internal: true }
+          { label: "My Quantum Codes Research", url: "/experience/research#quantum-codes-research", internal: true }
         ]
       },
       {
