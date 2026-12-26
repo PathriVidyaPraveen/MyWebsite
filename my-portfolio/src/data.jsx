@@ -1045,12 +1045,12 @@ const data = {
         synopsis: "Not all shadows disappear with light. Adi, a police officer in Visakhapatnam, lives a happy, ordinary life with his wife Nila and their two children, Dhruv and thirteen-year-old Tara. Until Tara disappears without a trace. What begins as a desperate search for his daughter slowly leads Adi towards truths far more horrifying than anything he was prepared to face. Some mysteries are better left buried. Some truths are better left unknown. *Grahanam* is a haunting psychological horror novel about happiness, uncertainty, and the terrifying consequences of uncovering the unknown. The eclipse will pass. But will the darkness?",
         tags: [],
         // Paste the store URLs when the book goes live; buttons appear automatically.
-        // While every url is empty, a "Coming soon" badge is shown instead.
+        // comingSoonText is shown as a badge beside them; set it to "" once every store is live.
         links: [
-          { label: "Buy on Amazon", url: "" },
+          { label: "Buy on Amazon", url: "https://www.amazon.com/dp/B0HXWCPH93" },
           { label: "Read on Google Play Books", url: "" }
         ],
-        comingSoonText: "Coming soon on Amazon & Google Play Books"
+        comingSoonText: "Coming soon on Google Play Books"
       }
     ],
 

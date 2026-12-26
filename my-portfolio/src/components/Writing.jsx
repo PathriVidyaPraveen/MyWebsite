@@ -93,15 +93,7 @@ const NovelCard = ({ novel }) => {
             {novel.tags.map((t, i) => <Tag key={i}>{t}</Tag>)}
           </div>
         )}
-        {!has(links) && novel.comingSoonText && (
-          <div className="mt-auto">
-            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-md border border-dashed border-accent-ink/50 text-accent-ink/80 cursor-default select-none">
-              <span className="w-2 h-2 rounded-full bg-accent-ink/70 animate-pulse" />
-              {novel.comingSoonText}
-            </span>
-          </div>
-        )}
-        {has(links) && (
+        {(has(links) || novel.comingSoonText) && (
           <div className="flex flex-wrap gap-3 mt-auto">
             {links.map((link, i) => (
               <a
@@ -114,6 +106,12 @@ const NovelCard = ({ novel }) => {
                 {link.label} <span className="ml-1 text-sm">↗</span>
               </a>
             ))}
+            {novel.comingSoonText && (
+              <span className="inline-flex items-center gap-2 px-4 py-2 rounded-md border border-dashed border-accent-ink/50 text-accent-ink/80 cursor-default select-none">
+                <span className="w-2 h-2 rounded-full bg-accent-ink/70 animate-pulse" />
+                {novel.comingSoonText}
+              </span>
+            )}
           </div>
         )}
       </div>
